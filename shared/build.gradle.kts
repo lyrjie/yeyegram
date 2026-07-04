@@ -17,8 +17,8 @@ kotlin {
             isStatic = true
         }
     }
-    
-    androidLibrary {
+
+    android {
        namespace = "dev.lyrjie.yeyegram.shared"
        compileSdk = libs.versions.android.compileSdk.get().toInt()
        minSdk = libs.versions.android.minSdk.get().toInt()
