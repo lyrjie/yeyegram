@@ -26,3 +26,4 @@
 
 [ ] Setup github CI/CD  
 [ ] Add renovate
+[ ] Setup project-health
