@@ -51,9 +51,8 @@ kotlin {
             implementation(libs.androidx.lifecycle.runtimeCompose)
             implementation(libs.koin.core)
             implementation(libs.koin.compose)
-            implementation(libs.koin.viewmodel)
-            implementation(libs.koin.viewmodel.navigation)
-            implementation(libs.koin.navigation)
+            implementation(libs.koin.compose.viewmodel)
+            implementation(libs.koin.compose.navigation3)
             implementation(libs.kotlinx.serialization.json)
         }
         commonTest.dependencies {
