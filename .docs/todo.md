@@ -22,6 +22,10 @@
 - DI
   - Koin
 
+### Reliability
+
+- Koin graph test
+
 ### CI/CD
 
 [ ] Setup github CI/CD  
